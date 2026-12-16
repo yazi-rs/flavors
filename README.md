@@ -120,7 +120,7 @@ See <https://yazi-rs.github.io/docs/flavors/overview> for details.
 
 ## [modus.yazi](https://github.com/azzamsa/modus.yazi)
 
-<img src="https://github.com/user-attachments/assets/51b9a15b-ad9a-4f7c-80b5-44b04864ba21" width="600" />
+<img src="https://raw.githubusercontent.com/azzamsa/modus.yazi/main/preview.png" width="600" />
 
 ## [obsidian-glow.yazi](https://github.com/ZimCodes/yazi-flavors/tree/main/obsidian-glow.yazi) / [obsidian-soft-glow.yazi](https://github.com/ZimCodes/yazi-flavors/tree/main/obsidian-soft-glow.yazi)
 
