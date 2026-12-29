@@ -166,6 +166,10 @@ This is a flavor which uses terminal colors, so it works with any terminal theme
 
 <img src="https://github.com/azzamsa/tokyo-black.yazi/blob/main/preview.png" width="600" />
 
+## [Koda](https://github.com/sub0xdai/koda.yazi)
+
+<img src="https://raw.githubusercontent.com/sub0xdai/koda.yazi/main/preview.png" width="600" />
+
 ## [One Dark Pro](https://github.com/CT-66/onedark-pro.yazi)
 
 <img src="https://github.com/CT-66/onedark-pro.yazi/blob/main/preview.png" width="600" />
